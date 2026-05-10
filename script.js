@@ -4,7 +4,7 @@
 // ============================================================
 
 // Backend URL — change this if deployed
-const BACKEND_URL = "http://localhost:8080/api";
+const BACKEND_URL = "http://agrofy-backend.onrender.com/api";
 
 // ============================================================
 // STATE
